@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: install -D index.html _site/index.html
+      - run: install -D -t _site index.html styles.css
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
