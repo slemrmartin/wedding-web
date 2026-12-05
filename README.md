@@ -1,6 +1,6 @@
 # Svatební web
 
-Martin Šlemr a Jana Crhová · 1. 5. 2027
+Jana Crhová a Martin Šlemr · 1. 5. 2027
 
 Statický český web bez závislostí a bez sestavení.
 

@@ -1,11 +1,13 @@
 # Specifikace – svatební web v1
 
 ## Obsah a funkce
-- Český statický web: Martin Šlemr a Jana Crhová, 1. 5. 2027, sobota.
+- Český statický web: Jana Crhová a Martin Šlemr, 1. 5. 2027, sobota.
 - Úvod: jména, datum, čas 11:30, Vila Barbora a tři zástupné fotografie.
 - Navigace: úvod, program a místo svatby pomocí kotev na jedné stránce.
 - Program: svatební obřad v 11:30; další položky budou doplněny později.
 - Místo: Vila Barbora, Hořičky 77, 552 05; interaktivní mapa OpenStreetMap se značkou (50.44782, 15.99720) převzatou ze schválené předlohy; odkazy na Mapy.com a web vily.
+
+- Pod místem svatby je samostatná sekce s nadpisem „Další info brzy doplníme“.
 
 ## Vzhled
 - Schválená předloha je základem implementace. Papírově krémové pozadí (#faf8f3), tmavý text (#383633), tlumená červená (#a84e45).
