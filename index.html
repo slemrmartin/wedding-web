@@ -27,66 +27,94 @@
 
 <section class="section" id="ucast" aria-labelledby="rsvp-title">
   <h2 id="rsvp-title">Potvrzení účasti</h2>
-  <p>Vyplňte prosím jednu odpověď za celou pozvánku. Uveďte jen hosty, kteří dorazí. Doprovod a děti zahrňte podle své pozvánky.</p>
-  <p>Prosíme o odpověď do <strong><time datetime="2027-01-31">31. ledna 2027</time></strong>.</p>
+  <div class="rsvp-intro">
+    <p>Za každou pozvánku prosíme o jednu odpověď. Doprovod a děti uveďte podle pozvánky.</p>
+    <p>Dejte nám vědět do <time datetime="2027-01-31">31. ledna 2027</time>.</p>
+  </div>
 
   <div class="rsvp">
-    <p><strong>Dorazí někdo z vaší pozvánky?</strong></p>
+    <fieldset class="rsvp-choices">
+      <legend>Dorazí někdo z vaší pozvánky?</legend>
+      <div class="rsvp-choice-list">
+        <label><input id="rsvp-attend" type="radio" name="rsvp-choice"> Ano</label>
+        <label><input id="rsvp-decline" type="radio" name="rsvp-choice"> Ne</label>
+      </div>
+    </fieldset>
 
-    <details name="attendance">
-      <summary>Ano, dorazíme</summary>
-      <form action="https://formspree.io/f/moewqkey" method="post" aria-label="Potvrzení účasti">
-        <input type="hidden" name="attendance" value="Ano">
-        <div hidden>
-          <label for="rsvp-yes-gotcha">Toto pole nevyplňujte</label>
-          <input id="rsvp-yes-gotcha" type="text" name="_gotcha" autocomplete="off">
-        </div>
+    <form class="rsvp-attend" action="https://formspree.io/f/moewqkey" method="post" aria-label="Potvrzení účasti">
+      <h3>Ano, dorazíme</h3>
+      <input type="hidden" name="attendance" value="Ano">
+      <div hidden>
+        <label for="rsvp-yes-gotcha">Toto pole nevyplňujte</label>
+        <input id="rsvp-yes-gotcha" type="text" name="_gotcha" autocomplete="off">
+      </div>
 
-        <label for="rsvp-yes-name">Jméno a příjmení osoby, která odpovídá</label>
+      <div class="rsvp-field">
+        <label for="rsvp-yes-name">Vaše jméno a příjmení</label>
         <input id="rsvp-yes-name" name="respondent" autocomplete="name" maxlength="160" required>
+      </div>
 
-        <label for="rsvp-adults">Jména dospělých, kteří dorazí</label>
-        <small id="rsvp-adults-help">Každé jméno napište na samostatný řádek.</small>
-        <textarea id="rsvp-adults" name="adults" rows="3" maxlength="800" aria-describedby="rsvp-adults-help" required></textarea>
+      <div class="rsvp-field">
+        <label for="rsvp-adults">Kteří dospělí dorazí?</label>
+        <p id="rsvp-adults-help">Každé jméno napište na nový řádek.</p>
+        <textarea id="rsvp-adults" name="adults" rows="2" maxlength="800" aria-describedby="rsvp-adults-help" required></textarea>
+      </div>
 
-        <label for="rsvp-children">Kolik dětí dorazí?</label>
+      <div class="rsvp-field rsvp-field-inline">
+        <label for="rsvp-children">Počet dětí, které dorazí</label>
         <input id="rsvp-children" name="children" type="number" min="0" step="1" value="0" required>
+      </div>
 
-        <label for="rsvp-diet">Stravovací požadavky (nepovinné)</label>
-        <small id="rsvp-diet-help">Pokud potřebujete upravit menu, napište prosím pro koho a co potřebuje.</small>
-        <textarea id="rsvp-diet" name="diet" rows="2" maxlength="1000" aria-describedby="rsvp-diet-help"></textarea>
-
-        <label for="rsvp-yes-email">Kontaktní e-mail (nepovinný)</label>
+      <div class="rsvp-field">
+        <label for="rsvp-yes-email">Kontaktní e-mail <span>(nepovinný)</span></label>
         <input id="rsvp-yes-email" name="email" type="email" autocomplete="email" maxlength="254">
+      </div>
 
-        <label for="rsvp-yes-message">Vzkaz (nepovinný)</label>
-        <textarea id="rsvp-yes-message" name="message" rows="3" maxlength="1500"></textarea>
-
-        <button class="btn primary" type="submit">Odeslat odpověď</button>
-      </form>
-    </details>
-
-    <details name="attendance">
-      <summary>Ne, nikdo nedorazí</summary>
-      <form action="https://formspree.io/f/moewqkey" method="post" aria-label="Omluva z účasti">
-        <input type="hidden" name="attendance" value="Ne">
-        <div hidden>
-          <label for="rsvp-no-gotcha">Toto pole nevyplňujte</label>
-          <input id="rsvp-no-gotcha" type="text" name="_gotcha" autocomplete="off">
+      <details class="rsvp-extras">
+        <summary>Stravování a vzkaz <span>(nepovinné)</span></summary>
+        <div class="rsvp-field">
+          <label for="rsvp-diet">Stravovací požadavky</label>
+          <p id="rsvp-diet-help">Napište prosím, pro koho máme menu upravit a co potřebuje.</p>
+          <textarea id="rsvp-diet" name="diet" rows="2" maxlength="1000" aria-describedby="rsvp-diet-help"></textarea>
         </div>
 
-        <label for="rsvp-no-name">Jméno a příjmení osoby, která odpovídá</label>
+        <div class="rsvp-field">
+          <label for="rsvp-yes-message">Vzkaz</label>
+          <textarea id="rsvp-yes-message" name="message" rows="2" maxlength="1500"></textarea>
+        </div>
+      </details>
+
+      <button class="btn primary" type="submit">Potvrdit účast</button>
+    </form>
+
+    <form class="rsvp-decline" action="https://formspree.io/f/moewqkey" method="post" aria-label="Omluva z účasti">
+      <h3>Ne, nedorazíme</h3>
+      <input type="hidden" name="attendance" value="Ne">
+      <div hidden>
+        <label for="rsvp-no-gotcha">Toto pole nevyplňujte</label>
+        <input id="rsvp-no-gotcha" type="text" name="_gotcha" autocomplete="off">
+      </div>
+
+      <div class="rsvp-field">
+        <label for="rsvp-no-name">Vaše jméno a příjmení</label>
         <input id="rsvp-no-name" name="respondent" autocomplete="name" maxlength="160" required>
+      </div>
 
-        <label for="rsvp-no-email">Kontaktní e-mail (nepovinný)</label>
+      <div class="rsvp-field">
+        <label for="rsvp-no-email">Kontaktní e-mail <span>(nepovinný)</span></label>
         <input id="rsvp-no-email" name="email" type="email" autocomplete="email" maxlength="254">
+      </div>
 
-        <label for="rsvp-no-message">Vzkaz (nepovinný)</label>
-        <textarea id="rsvp-no-message" name="message" rows="3" maxlength="1500"></textarea>
+      <details class="rsvp-extras">
+        <summary>Přidat vzkaz <span>(nepovinné)</span></summary>
+        <div class="rsvp-field">
+          <label for="rsvp-no-message">Vzkaz</label>
+          <textarea id="rsvp-no-message" name="message" rows="2" maxlength="1500"></textarea>
+        </div>
+      </details>
 
-        <button class="btn primary" type="submit">Odeslat odpověď</button>
-      </form>
-    </details>
+      <button class="btn primary" type="submit">Odeslat omluvu</button>
+    </form>
   </div>
 </section>
 </main>
