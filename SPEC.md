@@ -9,7 +9,7 @@
 
 - Pod místem svatby je samostatná sekce s nadpisem „Další info brzy doplníme“.
 - Potvrzení účasti přes Formspree do 31. ledna 2027. Jedna odpověď za pozvánku, povinné jméno odpovídající osoby a volba účasti. Při kladné odpovědi jsou povinná jména přítomných dospělých (včetně případného doprovodu) a počet dětí s výchozí hodnotou 0. Stravovací požadavky, kontaktní e-mail a vzkaz jsou nepovinné.
-- Karta potvrzení účasti nejprve nabízí volbu Ano nebo Ne. Po výběru zobrazí příslušný formulář. Stravovací požadavky a vzkaz jsou ve sbalitelné části.
+- Sekce potvrzení účasti je hned pod úvodem, před Programem. Karta nejprve nabízí volbu Ano nebo Ne. Po výběru zobrazí příslušný formulář. Stravovací požadavky a vzkaz jsou ve sbalitelné části.
 
 ## Vzhled
 - Schválená předloha je základem implementace. Papírově krémové pozadí (#faf8f3), tmavý text (#383633), tlumená červená (#a84e45).
