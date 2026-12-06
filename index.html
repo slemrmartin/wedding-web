@@ -4,7 +4,7 @@
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<header><a class="brand" href="#uvod">Naše svatba <span class="heart">♥</span></a><nav aria-label="Navigace"><a href="#program">Program</a><a href="#misto">Místo svatby</a></nav></header>
+<header><a class="brand" href="#uvod">Naše svatba <span class="heart">♥</span></a><nav aria-label="Navigace"><a href="#program">Program</a><a href="#misto">Místo svatby</a><a href="#ucast">Účast</a></nav></header>
 
 <main>
 
@@ -24,6 +24,72 @@
 <section class="section" id="misto"><div class="eyebrow">Kde se potkáme</div><h2>Místo svatby</h2><p class="venue">Vila Barbora</p><p class="address">Hořičky 77, 552 05</p><div class="venue-map"><iframe title="Mapa – Vila Barbora, Hořičky 77" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=15.9882%2C50.4435%2C16.0062%2C50.4521&amp;layer=mapnik&amp;marker=50.44782%2C15.99720"></iframe></div><div class="links"><a class="btn primary" href="https://mapy.com/zakladni?q=Vila%20Barbora%20Ho%C5%99i%C4%8Dky%2077" target="_blank" rel="noopener">Otevřít v Mapy.com</a><a class="btn" href="https://vilabarbora.cz/" target="_blank" rel="noopener">Web Vily Barbora</a></div></section>
 
 <section class="section" id="dalsi-info"><h2>Další info brzy doplníme</h2></section>
+
+<section class="section" id="ucast" aria-labelledby="rsvp-title">
+  <h2 id="rsvp-title">Potvrzení účasti</h2>
+  <p>Vyplňte prosím jednu odpověď za celou pozvánku. Uveďte jen hosty, kteří dorazí. Doprovod a děti zahrňte podle své pozvánky.</p>
+  <p>Prosíme o odpověď do <strong><time datetime="2027-01-31">31. ledna 2027</time></strong>.</p>
+  <p id="rsvp-status">Odesílání odpovědí bude dostupné po připojení formuláře.</p>
+
+  <div class="rsvp">
+    <p><strong>Dorazí někdo z vaší pozvánky?</strong></p>
+
+    <details name="attendance">
+      <summary>Ano, dorazíme</summary>
+      <form method="post" aria-label="Potvrzení účasti">
+        <input type="hidden" name="attendance" value="Ano">
+        <div hidden>
+          <label for="rsvp-yes-gotcha">Toto pole nevyplňujte</label>
+          <input id="rsvp-yes-gotcha" type="text" name="_gotcha" autocomplete="off">
+        </div>
+
+        <label for="rsvp-yes-name">Jméno a příjmení osoby, která odpovídá</label>
+        <input id="rsvp-yes-name" name="respondent" autocomplete="name" maxlength="160" required>
+
+        <label for="rsvp-adults">Jména dospělých, kteří dorazí</label>
+        <small id="rsvp-adults-help">Každé jméno napište na samostatný řádek.</small>
+        <textarea id="rsvp-adults" name="adults" rows="3" maxlength="800" aria-describedby="rsvp-adults-help" required></textarea>
+
+        <label for="rsvp-children">Kolik dětí dorazí?</label>
+        <input id="rsvp-children" name="children" type="number" min="0" step="1" value="0" required>
+
+        <label for="rsvp-diet">Stravovací požadavky (nepovinné)</label>
+        <small id="rsvp-diet-help">Pokud potřebujete upravit menu, napište prosím pro koho a co potřebuje.</small>
+        <textarea id="rsvp-diet" name="diet" rows="2" maxlength="1000" aria-describedby="rsvp-diet-help"></textarea>
+
+        <label for="rsvp-yes-email">Kontaktní e-mail (nepovinný)</label>
+        <input id="rsvp-yes-email" name="email" type="email" autocomplete="email" maxlength="254">
+
+        <label for="rsvp-yes-message">Vzkaz (nepovinný)</label>
+        <textarea id="rsvp-yes-message" name="message" rows="3" maxlength="1500"></textarea>
+
+        <button class="btn primary" type="submit" disabled aria-describedby="rsvp-status">Odeslat odpověď</button>
+      </form>
+    </details>
+
+    <details name="attendance">
+      <summary>Ne, nikdo nedorazí</summary>
+      <form method="post" aria-label="Omluva z účasti">
+        <input type="hidden" name="attendance" value="Ne">
+        <div hidden>
+          <label for="rsvp-no-gotcha">Toto pole nevyplňujte</label>
+          <input id="rsvp-no-gotcha" type="text" name="_gotcha" autocomplete="off">
+        </div>
+
+        <label for="rsvp-no-name">Jméno a příjmení osoby, která odpovídá</label>
+        <input id="rsvp-no-name" name="respondent" autocomplete="name" maxlength="160" required>
+
+        <label for="rsvp-no-email">Kontaktní e-mail (nepovinný)</label>
+        <input id="rsvp-no-email" name="email" type="email" autocomplete="email" maxlength="254">
+
+        <label for="rsvp-no-message">Vzkaz (nepovinný)</label>
+        <textarea id="rsvp-no-message" name="message" rows="3" maxlength="1500"></textarea>
+
+        <button class="btn primary" type="submit" disabled aria-describedby="rsvp-status">Odeslat odpověď</button>
+      </form>
+    </details>
+  </div>
+</section>
 </main>
 
 <footer><div class="divider">♥</div>1. 5. 2027 · Už se na vás těšíme!</footer>

@@ -298,6 +298,75 @@ footer {
 .welcome { margin: 4px auto 0; font-style: italic; font-size: 19px; }
 .program-note { font-style: italic; color: var(--muted); margin: 29px 0 0; }
 
+.rsvp {
+  max-width:32rem;
+  margin:1.75rem auto 0;
+  text-align:left;
+}
+
+.rsvp details {
+  margin:0 0 .75rem;
+  background:#fffdf9;
+  border:1px solid #e4dfd6;
+  border-radius:3px;
+}
+
+.rsvp summary {
+  cursor:pointer;
+  padding:.75rem 1rem;
+  color:var(--red);
+  font-weight:bold;
+}
+
+.rsvp form {
+  padding:0 1rem 1rem;
+}
+
+.rsvp label {
+  display:block;
+}
+
+.rsvp small {
+  display:block;
+  margin-bottom:.25rem;
+  font: .875rem/1.5 system-ui,sans-serif;
+}
+
+.rsvp input:not([type="hidden"]),
+.rsvp textarea {
+  width:100%;
+  margin:.25rem 0 1rem;
+  padding:.6rem;
+  border:1px solid #b6aea1;
+  border-radius:3px;
+  background:white;
+  color:inherit;
+  font:inherit;
+}
+
+.rsvp input[type="number"] {
+  width:6rem;
+}
+
+.rsvp textarea {
+  display:block;
+  resize:vertical;
+}
+
+.rsvp :focus-visible {
+  outline:2px solid var(--red);
+  outline-offset:3px;
+}
+
+.rsvp button {
+  cursor:pointer;
+}
+
+.rsvp button:disabled {
+  cursor:default;
+  opacity:.65;
+}
+
 @media (width > 550px) {
   header {
     padding:22px 25px;
