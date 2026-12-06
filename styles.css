@@ -362,11 +362,6 @@ footer {
   cursor:pointer;
 }
 
-.rsvp button:disabled {
-  cursor:default;
-  opacity:.65;
-}
-
 @media (width > 550px) {
   header {
     padding:22px 25px;

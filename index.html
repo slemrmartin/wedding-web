@@ -29,14 +29,13 @@
   <h2 id="rsvp-title">Potvrzení účasti</h2>
   <p>Vyplňte prosím jednu odpověď za celou pozvánku. Uveďte jen hosty, kteří dorazí. Doprovod a děti zahrňte podle své pozvánky.</p>
   <p>Prosíme o odpověď do <strong><time datetime="2027-01-31">31. ledna 2027</time></strong>.</p>
-  <p id="rsvp-status">Odesílání odpovědí bude dostupné po připojení formuláře.</p>
 
   <div class="rsvp">
     <p><strong>Dorazí někdo z vaší pozvánky?</strong></p>
 
     <details name="attendance">
       <summary>Ano, dorazíme</summary>
-      <form method="post" aria-label="Potvrzení účasti">
+      <form action="https://formspree.io/f/moewqkey" method="post" aria-label="Potvrzení účasti">
         <input type="hidden" name="attendance" value="Ano">
         <div hidden>
           <label for="rsvp-yes-gotcha">Toto pole nevyplňujte</label>
@@ -63,13 +62,13 @@
         <label for="rsvp-yes-message">Vzkaz (nepovinný)</label>
         <textarea id="rsvp-yes-message" name="message" rows="3" maxlength="1500"></textarea>
 
-        <button class="btn primary" type="submit" disabled aria-describedby="rsvp-status">Odeslat odpověď</button>
+        <button class="btn primary" type="submit">Odeslat odpověď</button>
       </form>
     </details>
 
     <details name="attendance">
       <summary>Ne, nikdo nedorazí</summary>
-      <form method="post" aria-label="Omluva z účasti">
+      <form action="https://formspree.io/f/moewqkey" method="post" aria-label="Omluva z účasti">
         <input type="hidden" name="attendance" value="Ne">
         <div hidden>
           <label for="rsvp-no-gotcha">Toto pole nevyplňujte</label>
@@ -85,7 +84,7 @@
         <label for="rsvp-no-message">Vzkaz (nepovinný)</label>
         <textarea id="rsvp-no-message" name="message" rows="3" maxlength="1500"></textarea>
 
-        <button class="btn primary" type="submit" disabled aria-describedby="rsvp-status">Odeslat odpověď</button>
+        <button class="btn primary" type="submit">Odeslat odpověď</button>
       </form>
     </details>
   </div>

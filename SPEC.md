@@ -23,5 +23,4 @@
 - Ověřit šířky 360, 390, 768 a 1440 px, bez vodorovného přetékání, funkční kotvy a externí odkazy, načtení CSS a mapy.
 - Mapa je externí služba; její dostupnost závisí na připojení návštěvníka.
 - Obě varianty RSVP odesílají HTML `POST` na stejnou veřejnou adresu formuláře ve Formspree. Formspree zajišťuje filtraci spamu, formuláře obsahují skryté pole `_gotcha`.
-- Pro zapnutí odesílání nastav veřejnou Formspree adresu jako atribut `action` obou RSVP formulářů v `index.html`. Poté smaž odstavec `rsvp-status` a atributy `disabled` a `aria-describedby` z obou odesílacích tlačítek.
 - Nasazení stávajícím GitHub Actions workflow po začlenění do main.
