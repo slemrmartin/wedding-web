@@ -11,6 +11,7 @@
 
 html {
   scroll-behavior:smooth;
+  scroll-padding-top:4.25rem;
 }
 
 body {
@@ -26,12 +27,16 @@ a {
 }
 
 header {
+  position:sticky;
+  top:0;
+  z-index:3;
   max-width:1050px;
   margin:auto;
   padding:17px 15px;
   display:flex;
   justify-content:space-between;
   align-items:center;
+  background:var(--paper);
   border-bottom:1px solid #e4dfd6;
 }
 
@@ -466,6 +471,9 @@ footer {
 }
 
 @media (width > 550px) {
+  html {
+    scroll-padding-top:5.25rem;
+  }
   header {
     padding:22px 25px;
   }
