@@ -18,7 +18,7 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: Georgia, serif;
+  font-family: Georgia, "Noto Serif", serif;
   line-height: 1.6;
 }
 
@@ -34,6 +34,7 @@ header {
   min-height: 59px;
   margin: auto;
   padding: 10px clamp(10px, 3.85vw, 25px);
+  padding-inline-end: clamp(10px, 5.4vw, 25px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -45,13 +46,13 @@ header {
 .brand {
   text-decoration: none;
   font-style: italic;
-  font-size: clamp(16px, 4.6vw, 21px);
+  font-size: clamp(16px, 4.35vw, 21px);
   white-space: nowrap;
 }
 
 nav {
   display: flex;
-  gap: clamp(.55rem, 4.6vw, 1.5rem);
+  gap: clamp(.55rem, 5.3vw, 1.5rem);
   font: clamp(11px, 3.08vw, 14px)/1.4 system-ui, sans-serif;
 }
 
@@ -71,16 +72,14 @@ header a:focus-visible {
 
 .hero {
   /* Scale the narrow composition up to a 520px-wide canvas. */
-  --hero-unit: min(.25641vw, 1.33333px);
+  --hero-unit: min(calc(100vw / 390), calc(4px / 3));
   position: relative;
   isolation: isolate;
   overflow: hidden;
   min-height: calc(693 * var(--hero-unit));
   padding: calc(51 * var(--hero-unit)) 0 calc(38 * var(--hero-unit));
   text-align: center;
-  background:
-    radial-gradient(circle, #9c81512a .6px, transparent .85px) 0 0 / 10px 10px,
-    radial-gradient(ellipse at 50% 43%, #faf8f3 22%, #f6f1e7 61%, #eee5d5 100%);
+  background: #faf8f3;
 }
 
 .eyebrow {
@@ -98,9 +97,9 @@ header a:focus-visible {
 
 .hero h1 {
   margin: calc(15 * var(--hero-unit)) 0 calc(11 * var(--hero-unit));
-  font-size: calc(40 * var(--hero-unit));
+  font-size: calc(39.5 * var(--hero-unit));
   font-weight: 400;
-  line-height: 1.1;
+  line-height: 1.115;
   letter-spacing: -.05em;
 }
 
@@ -118,24 +117,24 @@ header a:focus-visible {
 
 .date {
   margin: 0;
-  font-size: calc(21.5 * var(--hero-unit));
-  line-height: 1.25;
+  font-size: calc(20 * var(--hero-unit));
+  line-height: 1.34;
   letter-spacing: .08em;
 }
 
 .sub {
   margin: calc(8 * var(--hero-unit)) 0 0;
   color: var(--muted);
-  font-size: calc(18 * var(--hero-unit));
-  line-height: 1.3;
+  font-size: calc(17 * var(--hero-unit));
+  line-height: 1.38;
 }
 
 .gallery {
   display: grid;
   grid-template-columns: 1fr 1.14fr 1fr;
   align-items: center;
-  gap: calc(6 * var(--hero-unit));
-  width: calc(338 * var(--hero-unit));
+  gap: calc(5 * var(--hero-unit));
+  width: calc(334 * var(--hero-unit));
   margin: calc(26 * var(--hero-unit)) auto 0;
 }
 
@@ -180,7 +179,7 @@ header a:focus-visible {
 .photo small {
   position: absolute;
   inset: auto 0 calc(5 * var(--hero-unit));
-  font: max(7px, calc(7 * var(--hero-unit))) system-ui, sans-serif;
+  font: max(6px, calc(6.5 * var(--hero-unit))) system-ui, sans-serif;
   text-transform: uppercase;
 }
 
@@ -188,24 +187,19 @@ header a:focus-visible {
   display: block;
   width: calc(160 * var(--hero-unit));
   height: auto;
-  margin: calc(16 * var(--hero-unit)) auto 0;
+  margin: calc(19 * var(--hero-unit)) auto 0;
 }
 
 .welcome {
   max-width: calc(232 * var(--hero-unit));
   margin: calc(8 * var(--hero-unit)) auto 0;
-  font-size: calc(20 * var(--hero-unit));
+  font-size: calc(18 * var(--hero-unit));
   font-style: italic;
-  line-height: 1.24;
+  line-height: 1.38;
 }
 
 .heart {
   color: var(--red);
-}
-
-.map-definitions {
-  position: absolute;
-  overflow: hidden;
 }
 
 .journey {
@@ -213,100 +207,13 @@ header a:focus-visible {
   z-index: -1;
   inset: 0;
   width: min(100%, 520px);
+  height: 100%;
   margin: auto;
-  color: #876943;
   pointer-events: none;
 }
 
-.journey-landscape {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.journey-landscape-wide,
-.journey-compass,
-.journey-label,
-.journey-caption {
+.journey-wide {
   display: none;
-}
-
-.map-mountains {
-  color: #a7987a;
-  opacity: .3;
-}
-
-.map-forest {
-  color: #878f7b;
-  opacity: .42;
-}
-
-.map-trail {
-  fill: none;
-  stroke: #b89361;
-  stroke-width: 1.6;
-  stroke-dasharray: 2.8 5.8;
-  opacity: .78;
-}
-
-.journey-ring,
-.journey-stop {
-  position: absolute;
-  transform: translate(-50%, -50%);
-}
-
-.journey-ring {
-  top: 7.7%;
-  width: calc(94 * var(--hero-unit));
-}
-
-.journey-ring-start {
-  left: 14.1%;
-}
-
-.journey-ring-home {
-  left: 85.9%;
-}
-
-.journey-stop {
-  width: calc(57 * var(--hero-unit));
-}
-
-.journey-stop svg {
-  display: block;
-  width: 100%;
-  overflow: visible;
-}
-
-.journey-massage {
-  top: 66.3%;
-  left: 11.5%;
-}
-
-.journey-seaside {
-  top: 93%;
-  left: 50%;
-}
-
-.journey-child {
-  top: 69.9%;
-  left: 88%;
-}
-
-.map-badge-outline {
-  fill: #f7f1e4;
-  stroke: #c4a574;
-  stroke-width: 1.25;
-  stroke-dasharray: 2 4;
-}
-
-.map-symbol {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
 }
 
 .section {
@@ -319,7 +226,7 @@ header a:focus-visible {
 
 #ucast {
   width: calc(100% - 46px);
-  padding: clamp(16px, 3vw, 36px) 0 45px;
+  padding: clamp(12px, 3vw, 36px) 0 45px;
 }
 
 #ucast h2 {
@@ -629,25 +536,37 @@ footer {
   }
 }
 
+@media (520px < width < 900px) {
+  .hero {
+    background: radial-gradient(ellipse at center, #faf8f3 44%, #efe7d9);
+  }
+
+  .journey {
+    mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  }
+}
+
 @media (width >= 900px) {
   header {
     min-height: 75px;
+    padding-inline-end: 33px;
   }
 
   .brand {
-    font-size: 23px;
+    font-size: 22px;
   }
 
   nav {
     gap: clamp(1.5rem, 2.6vw, 2.4rem);
   }
 
+  nav a:last-child {
+    margin-inline-start: clamp(16px, 2.1vw, 30px);
+  }
+
   .hero {
     min-height: 830px;
     padding: 70px 20px 60px;
-    background:
-      radial-gradient(circle, #9c815119 .5px, transparent .75px) 0 0 / 8px 8px,
-      radial-gradient(ellipse at 50% 45%, #faf8f3 25%, #f6f1e7 61%, #eee5d5 100%);
   }
 
   .hero .eyebrow {
@@ -656,8 +575,8 @@ footer {
 
   .hero h1 {
     margin: 14px 0 10px;
-    font-size: clamp(57px, 5.5vw, 79px);
-    line-height: 1.06;
+    font-size: clamp(57px, 5.25vw, 75px);
+    line-height: 1.12;
     letter-spacing: -.035em;
   }
 
@@ -666,12 +585,13 @@ footer {
   }
 
   .date {
-    font-size: 25px;
+    font-size: 24px;
+    line-height: 1.3;
   }
 
   .sub {
     margin-top: 9px;
-    font-size: 18px;
+    font-size: 17px;
   }
 
   .gallery {
@@ -695,130 +615,25 @@ footer {
 
   .sketch {
     width: 160px;
-    margin-top: 34px;
+    margin-top: 38px;
   }
 
   .welcome {
     max-width: none;
     margin-top: 12px;
-    font-size: 22px;
+    font-size: 19.5px;
   }
 
   .journey {
     width: 100%;
   }
 
-  .journey-landscape-narrow {
+  .journey-narrow {
     display: none;
   }
 
-  .journey-landscape-wide,
-  .journey-compass,
-  .journey-label,
-  .journey-caption {
+  .journey-wide {
     display: block;
-  }
-
-  .map-border,
-  .map-river {
-    fill: none;
-    stroke-width: 1.6;
-  }
-
-  .map-border {
-    stroke: #c7b28d;
-    opacity: .32;
-  }
-
-  .map-river {
-    stroke: #a9b5b0;
-    stroke-width: 2;
-    opacity: .39;
-  }
-
-  .map-trail {
-    stroke-width: 2.6;
-    stroke-linecap: round;
-    stroke-dasharray: 3 8;
-  }
-
-  .journey-compass {
-    position: absolute;
-    top: 4.8%;
-    right: 3.65%;
-    width: clamp(74px, 8.6vw, 124px);
-    opacity: .55;
-  }
-
-  .journey-ring {
-    width: clamp(120px, 15.3vw, 220px);
-  }
-
-  .journey-ring-start {
-    top: 32%;
-    left: 16.5%;
-  }
-
-  .journey-ring-home {
-    top: 35%;
-    left: 84%;
-  }
-
-  .journey-start-label,
-  .journey-home-label {
-    position: absolute;
-    transform: translateX(-50%);
-  }
-
-  .journey-start-label {
-    top: 44.1%;
-    left: 15.4%;
-  }
-
-  .journey-home-label {
-    top: 47.2%;
-    left: 84%;
-  }
-
-  .journey-stop {
-    width: clamp(70px, 6.67vw, 96px);
-  }
-
-  .journey-massage {
-    top: 56.6%;
-    left: 15.45%;
-  }
-
-  .journey-seaside {
-    top: 82.4%;
-    left: 27.35%;
-  }
-
-  .journey-child {
-    top: 81%;
-    left: 78.9%;
-  }
-
-  .journey-stop .journey-label {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    white-space: nowrap;
-  }
-
-  .journey-label,
-  .journey-caption {
-    font-size: 16px;
-    font-style: italic;
-    line-height: 1.2;
-  }
-
-  .journey-caption {
-    position: absolute;
-    inset: auto 0 15px;
-    font-size: 14px;
-    letter-spacing: .28em;
-    text-transform: uppercase;
   }
 }
 

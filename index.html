@@ -9,137 +9,231 @@
 <main>
 
 <section class="hero" id="uvod" aria-labelledby="wedding-title">
-  <svg class="map-definitions" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <svg class="journey" role="img" aria-label="Mapa naší společné výpravy. Začátek cesty, společná masáž, dovolené u moře, naše holčička a společný domov.">
     <defs>
-      <linearGradient id="ring-band" x1="0" y1="0" x2="1" y2=".65" gradientUnits="objectBoundingBox">
-        <stop stop-color="#f8e6ab"/>
-        <stop offset=".23" stop-color="#d5aa62"/>
-        <stop offset=".42" stop-color="#f7e4a9"/>
-        <stop offset=".74" stop-color="#c5a065"/>
-        <stop offset="1" stop-color="#ae854a"/>
+      <radialGradient id="paper">
+        <stop offset=".45" stop-color="#faf8f3" stop-opacity="0"/>
+        <stop offset="1" stop-color="#c19b60" stop-opacity=".18"/>
+      </radialGradient>
+      <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="4" r=".5" fill="#a88652" opacity=".25"/>
+        <circle cx="7" cy="9" r=".32" fill="#a88652" opacity=".3"/>
+      </pattern>
+      <linearGradient id="metalOuter" x1=".03" x2=".95" y1=".08" y2=".75">
+        <stop stop-color="#b19053"/>
+        <stop offset=".13" stop-color="#dabd80"/>
+        <stop offset=".28" stop-color="#f8e6b5"/>
+        <stop offset=".39" stop-color="#e4c884"/>
+        <stop offset=".53" stop-color="#d5ac64"/>
+        <stop offset=".7" stop-color="#f5dca2"/>
+        <stop offset=".85" stop-color="#bd9655"/>
+        <stop offset="1" stop-color="#a47c40"/>
       </linearGradient>
-      <linearGradient id="ring-rim" x1="0" y1="1" x2="1" y2="0">
-        <stop stop-color="#e4bd76"/>
-        <stop offset=".34" stop-color="#fff3c9"/>
-        <stop offset=".68" stop-color="#e7c780"/>
-        <stop offset="1" stop-color="#fff0bc"/>
+      <linearGradient id="metalLip" x1=".06" y1=".07" x2=".89" y2=".95">
+        <stop stop-color="#e8c98c"/>
+        <stop offset=".21" stop-color="#fff3d4"/>
+        <stop offset=".37" stop-color="#edcf8f"/>
+        <stop offset=".56" stop-color="#cba364"/>
+        <stop offset=".75" stop-color="#f8e4b6"/>
+        <stop offset="1" stop-color="#c2a067"/>
       </linearGradient>
-      <linearGradient id="ring-inside" x1="0" y1="1" x2=".82" y2="0">
-        <stop stop-color="#fff2bb"/>
-        <stop offset=".47" stop-color="#f1d393"/>
-        <stop offset=".86" stop-color="#c09a5e"/>
-        <stop offset="1" stop-color="#e4c487"/>
+      <linearGradient id="metalInner" x1=".08" x2=".43" y1="0" y2="1">
+        <stop stop-color="#a88348"/>
+        <stop offset=".17" stop-color="#c4a160"/>
+        <stop offset=".46" stop-color="#f2d89e"/>
+        <stop offset=".67" stop-color="#f8e7b9"/>
+        <stop offset=".88" stop-color="#d7b572"/>
+        <stop offset="1" stop-color="#bea06a"/>
       </linearGradient>
-      <symbol id="map-ring" viewBox="-110 -85 220 170">
-        <ellipse cx="0" cy="27" rx="97" ry="38" fill="#795d2d" opacity=".045"/>
-        <path d="M-94 0v15a94 47 0 0 0 188 0V0a94 47 0 0 1-188 0Z" fill="url(#ring-band)"/>
-        <path d="M-87 3a87 42 0 0 1 174 0v11a87 39 0 0 0-174 0Z" fill="url(#ring-inside)"/>
-        <path d="M-94 0a94 47 0 1 0 188 0 94 47 0 1 0-188 0Zm7 1a87 41 0 1 1 174 0 87 41 0 1 1-174 0Z" fill="url(#ring-rim)" fill-rule="evenodd"/>
-        <ellipse rx="93" ry="46" fill="none" stroke="#fff4cc" stroke-width="1.25" opacity=".72"/>
-        <g fill="none" stroke="#886838" stroke-width=".69" stroke-linecap="round">
-          <path d="M-75-12q-4-1-3-4t5 2l-1 5m-2-9 4 3m5-4q-3-6 2-6t1 5l3 2m4-8q-2-7 3-6t2 4l-3 1 4 3m8-6q-3-5 2-6t3 4l-3 3m10-6q-2-5 2-6t3 3l-2 2 3 2m13-3q-2-5 2-5t3 4l-3 3m14-3q-3-6 1-6t4 3l-4 4 5 1m11-3q-2-6 2-5t2 4l-2 3m13 1q-3-5 1-5t4 4l-3 2m11 1q-2-5 2-5t2 4l-3 2m12 4q-1-6 3-5t2 4l-3 2m10 4q0-6 4-4t1 4l-3 3m9 6q0-6 4-5t0 5l-3 2"/>
-          <path d="m-65-28 1-2m24-10 2-1m27-4 2-1m23 2 2-1m22 6 2-1m17 9 2-1m13 10 2-1" opacity=".7"/>
+      <linearGradient id="roundShade" x1="0" x2="0" y1="0" y2="1">
+        <stop stop-color="#a1804a" stop-opacity=".02"/>
+        <stop offset=".48" stop-color="#fff8d8" stop-opacity=".18"/>
+        <stop offset=".76" stop-color="#fff8d8" stop-opacity=".03"/>
+        <stop offset="1" stop-color="#8f6c37" stop-opacity=".3"/>
+      </linearGradient>
+      <radialGradient id="ringShadow">
+        <stop stop-color="#694a25" stop-opacity=".17"/>
+        <stop offset="1" stop-color="#694a25" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="hole">
+        <ellipse rx="104" ry="62"/>
+      </clipPath>
+      <clipPath id="innerBand">
+        <path d="M-104 0 A104 62 0 0 1 104 0 L104 26 A104 62 0 0 0 -104 26Z"/>
+      </clipPath>
+      <radialGradient id="m-paper">
+        <stop offset=".45" stop-color="#faf8f3" stop-opacity="0"/>
+        <stop offset="1" stop-color="#c19b60" stop-opacity=".18"/>
+      </radialGradient>
+      <pattern id="m-dots" width="11" height="11" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="4" r=".5" fill="#a88652" opacity=".25"/>
+        <circle cx="7" cy="9" r=".32" fill="#a88652" opacity=".3"/>
+      </pattern>
+      <g fill="none" stroke="#8c7e60" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" id="journey-mountains">
+        <path d="M0 50L24 15 34 30 54 0 85 49M43 15l11-15 9 22-9-7-5 5M72 32l13 17M60 27l-6-12-8 15M-27 51l18-24 15 22M84 50l24-32 23 34M98 31l10-13 8 16M-20 56Q50 62 132 56"/>
+        <path d="M20 57l-8 9m17-8-7 10m15-9-5 7m35-8 6 8m5-9 8 8m10-8 6 6"/>
+      </g>
+      <g stroke="#78826b" stroke-width="1.1" opacity=".37" fill="none" id="journey-forest">
+        <path d="M0 0v-16m0-9-8 10h5l-8 8h22l-8-8h5l-8-10"/>
+        <path d="M22 13v-16m0-9-8 10h5l-8 8h22l-8-8h5l-8-10"/>
+        <path d="M40 -8v-16m0-9-8 10h5l-8 8h22l-8-8h5l-8-10"/>
+        <path d="M58 3v-16m0-9-8 10h5l-8 8h22l-8-8h5l-8-10"/>
+        <path d="M77 19v-16m0-9-8 10h5l-8 8h22l-8-8h5l-8-10"/>
+        <path d="M94 -4v-16m0-9-8 10h5l-8 8h22l-8-8h5l-8-10"/>
+      </g>
+      <g opacity="0.95" id="journey-ring">
+        <ellipse cy="76" rx="125" ry="24" fill="url(#ringShadow)"/>
+        <path d="M-117 0 A117 69 0 0 0 117 0 C117 12 117 23 113.5 26 A113.5 67 0 0 1 -113.5 26 C-117 23 -117 12 -117 0Z" fill="url(#metalOuter)"/>
+        <path d="M-117 0 A117 69 0 0 0 117 0 C117 12 117 23 113.5 26 A113.5 67 0 0 1 -113.5 26 C-117 23 -117 12 -117 0Z" fill="url(#roundShade)"/>
+        <path d="M-116 5 A119 70 0 0 0 116 5" fill="none" stroke="#fef2cc" stroke-width="2.0" opacity=".22" stroke-linecap="round"/>
+        <g clip-path="url(#hole)">
+          <path d="M-104 0 A104 62 0 0 1 104 0 L104 26 A104 62 0 0 0 -104 26Z" fill="url(#metalInner)"/>
+          <path d="M-103 2 A103 62 0 0 1 103 2" fill="none" stroke="#9d7b45" stroke-width="1.5" opacity=".42"/>
+          <path d="M-103 24 A103 62 0 0 1 103 24" fill="none" stroke="#fff4d0" stroke-width="1.5" opacity=".6"/>
+          <g clip-path="url(#innerBand)" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <g transform="translate(-84.00 -17.50) rotate(-46.00) scale(.72 .64)">
+              <path d="M-4 9Q-8 1 -3 -5Q0 -9 5 -4Q8 1 4 5Q-1 7 -3 2M0 5L0 13M4 -9l2 -3" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-4 9Q-8 1 -3 -5Q0 -9 5 -4Q8 1 4 5Q-1 7 -3 2M0 5L0 13M4 -9l2 -3" stroke="#88612c"/>
+            </g>
+            <g transform="translate(-68.59 -29.51) rotate(-30.88) scale(.72 .64)">
+              <path d="M-6 7Q-5 -3 2 -5Q9 -5 5 1Q1 5 -3 3M5 0L2 12M-1 -8q3 -4 5 0" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-6 7Q-5 -3 2 -5Q9 -5 5 1Q1 5 -3 3M5 0L2 12M-1 -8q3 -4 5 0" stroke="#88612c"/>
+            </g>
+            <g transform="translate(-48.50 -38.73) rotate(-19.05) scale(.72 .64)">
+              <path d="M-7 7Q-8 -3 -1 -6Q6 -8 6 -1Q6 6 0 5M0 5Q4 10 8 6M-1 -10l1 -2" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-7 7Q-8 -3 -1 -6Q6 -8 6 -1Q6 6 0 5M0 5Q4 10 8 6M-1 -10l1 -2" stroke="#88612c"/>
+            </g>
+            <g transform="translate(-25.11 -44.52) rotate(-9.10) scale(.72 .64)">
+              <path d="M-5 5L-2 -8M-2 -4Q7 -9 7 -2Q7 5 -2 6M-2 6L-1 13M3 -12l2 -1" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-5 5L-2 -8M-2 -4Q7 -9 7 -2Q7 5 -2 6M-2 6L-1 13M3 -12l2 -1" stroke="#88612c"/>
+            </g>
+            <g transform="translate(-0.00 -46.50) rotate(-0.00) scale(.72 .64)">
+              <path d="M-7 -1Q-1 -8 5 -5Q10 -1 4 5Q-1 8 -4 3M-4 3l2 9M6 4l2 -7" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-7 -1Q-1 -8 5 -5Q10 -1 4 5Q-1 8 -4 3M-4 3l2 9M6 4l2 -7" stroke="#88612c"/>
+            </g>
+            <g transform="translate(25.11 -44.52) rotate(9.10) scale(.72 .64)">
+              <path d="M-6 8Q0 -11 6 -3Q9 3 2 5Q-2 6 -1 1M-2 4l3 9M0 -10l4 -3" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-6 8Q0 -11 6 -3Q9 3 2 5Q-2 6 -1 1M-2 4l3 9M0 -10l4 -3" stroke="#88612c"/>
+            </g>
+            <g transform="translate(48.50 -38.73) rotate(19.05) scale(.72 .64)">
+              <path d="M-6 4q-3 -8 3 -10q8 -3 8 4q0 7 -7 8M-2 6l0 7M7 -10l1 -2" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-6 4q-3 -8 3 -10q8 -3 8 4q0 7 -7 8M-2 6l0 7M7 -10l1 -2" stroke="#88612c"/>
+            </g>
+            <g transform="translate(68.59 -29.51) rotate(30.88) scale(.72 .64)">
+              <path d="M-7 6Q-3 -5 2 -6Q9 -7 5 1L0 6L0 12M-4 -9l6 -3M5 1l4 2" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-7 6Q-3 -5 2 -6Q9 -7 5 1L0 6L0 12M-4 -9l6 -3M5 1l4 2" stroke="#88612c"/>
+            </g>
+            <g transform="translate(84.00 -17.50) rotate(46.00) scale(.72 .64)">
+              <path d="M-5 8Q-4 -3 2 -5Q9 -7 6 1Q3 6 -3 4M-3 4l-1 9M2 -9l2 -3" transform="translate(.45 .65)" stroke="#fff4cc" opacity=".8"/>
+              <path d="M-5 8Q-4 -3 2 -5Q9 -7 6 1Q3 6 -3 4M-3 4l-1 9M2 -9l2 -3" stroke="#88612c"/>
+            </g>
+          </g>
         </g>
-      </symbol>
-      <symbol id="map-mountains" viewBox="0 0 270 110">
-        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="m4 78 28-33 17 18 29-34 12 18 26-40 41 57 29-33 35 46m-119-43 14-27 16 31m-22-9 7-5 9 9m2-18 17 25 12 25m21-17 8-17 10 20M12 85q109 10 224 2"/>
-          <path d="m110 109 25-26 13 14 19-25 11 12 11-27 27 35 20-23 23 33m-83-24 13-21 10 23m-51 26 19-20 8 8m-54 15q61 5 145-2"/>
-          <path d="m68 89-11 13m23-12-10 14m22-13-7 9m54-8 9 11m29-11 9 10m18-11 9 9m-45 8-6 8m18-7-6 9m49-10 7 9"/>
+        <path d="M-117 0 A117 69 0 1 0 117 0 A117 69 0 1 0 -117 0 Z M-104 0 A104 62 0 1 1 104 0 A104 62 0 1 1 -104 0 Z" fill="url(#metalLip)" fill-rule="evenodd"/>
+        <ellipse rx="114.5" ry="67.7" fill="none" stroke="#fff5d8" stroke-width="1.3" opacity=".60"/>
+        <ellipse rx="104" ry="62" fill="none" stroke="#b99559" stroke-width=".8" opacity=".6"/>
+      </g>
+      <g id="journey-massage">
+        <ellipse rx="43" ry="40" fill="#f8f3e7" fill-opacity=".92" stroke="#bca47d" stroke-width="1" stroke-dasharray="2 4"/>
+        <g fill="none" stroke="#856845" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke-width="1.9">
+            <path d="M-31 13H31M-27 13v13m54-13v13M-32 8h64v5h-64z"/>
+            <circle cx="-24" cy="0" r="6"/>
+            <path d="M-18 5q8-11 20-7l19 5 11 2M-17 8h47M6-9l-6-4-9 13M11-7L5 1-4 3M8-7l8-5"/>
+            <circle cx="18" cy="-22" r="7"/>
+            <path d="M15-14Q4-11 9-5M20-15l8 13-1 9M21-13l9 13v7M13-8l-5 7m20 12v15"/>
+          </g>
         </g>
-      </symbol>
-      <path id="map-tree" d="M17 7 5 21h7L3 30h28l-9-9h7L17 7v32"/>
-      <symbol id="map-forest" viewBox="0 0 140 70">
-        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <use href="#map-tree"/>
-          <use href="#map-tree" x="27" y="16"/>
-          <use href="#map-tree" x="47" y="-6"/>
-          <use href="#map-tree" x="70" y="9"/>
-          <use href="#map-tree" x="92" y="23"/>
-          <use href="#map-tree" x="111" y="0"/>
+      </g>
+      <g id="journey-seaside">
+        <ellipse rx="43" ry="40" fill="#f8f3e7" fill-opacity=".92" stroke="#bca47d" stroke-width="1" stroke-dasharray="2 4"/>
+        <g fill="none" stroke="#856845" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke-width="1.7">
+            <path d="M-32 12q8-7 16 0t16 0q8-7 16 0t16 0M-32 21q8-7 16 0t16 0q8-7 16 0t16 0M-29 3h58"/>
+            <path d="M-17 2a12 12 0 0 1 24 0M-5-14v-5m-15 9-4-4m34 4 4-4M-25-3l-5-2"/>
+            <path d="M7-23l10-2 8-11 3 2-4 11 11 8-2 3-13-5-6 7-3-1 3-9-8-4z" fill="#b9a17c" stroke-width="1.4"/>
+          </g>
         </g>
-      </symbol>
-      <symbol id="map-compass" viewBox="0 0 124 138">
-        <g fill="none" stroke="#ae9163" stroke-width=".8">
-          <circle cx="62" cy="68" r="37"/>
-          <circle cx="62" cy="68" r="32" stroke-dasharray="1 3"/>
-          <path d="m62 20 7 41 41 7-41 7-7 41-7-41-41-7 41-7Z"/>
-          <path d="m62 20 7 41-7 7Zm48 48-41 7-7-7ZM62 116l-7-41 7-7ZM14 68l41-7 7 7Z" fill="#c6ad7d"/>
+      </g>
+      <g id="journey-child">
+        <ellipse rx="43" ry="40" fill="#f8f3e7" fill-opacity=".92" stroke="#bca47d" stroke-width="1" stroke-dasharray="2 4"/>
+        <g fill="none" stroke="#856845" stroke-linecap="round" stroke-linejoin="round">
+          <g stroke-width="1.8">
+            <path d="M-13-18q-12-5-16 8m16-9q-10 4-10 15m36-14q12-5 16 8m-16-9q10 4 10 15" stroke-width="2.7"/>
+            <path d="M-27-13q-3 7 0 11m54-11q3 7 0 11M-27-10l5 4m49-4-5 4"/>
+            <circle cy="-12" r="14"/>
+            <path d="M-13-13q3-13 13-13q10 0 13 13Q3-16 0-22q-5 8-13 9"/>
+            <circle cx="-4.8" cy="-12" r="1" fill="#7b6546"/>
+            <circle cx="4.8" cy="-12" r="1" fill="#7b6546"/>
+            <path d="M-3-6q3 3 6 0M-5 2Q-8 12-15 21h30Q8 12 5 2M-6 5l-16 10M6 5l16 10M-5 21v11m10-11v11"/>
+          </g>
         </g>
-        <g fill="#9d8159" font-family="Georgia, serif" font-size="9" text-anchor="middle">
-          <text x="62" y="13">S</text><text x="118" y="71">V</text>
-          <text x="62" y="131">J</text><text x="5" y="71">Z</text>
-        </g>
-      </symbol>
-      <symbol id="map-massage" viewBox="0 0 100 100">
-        <ellipse cx="50" cy="50" rx="48" ry="45" class="map-badge-outline"/>
-        <g class="map-symbol">
-          <circle cx="70" cy="25" r="8"/><circle cx="23" cy="51" r="7"/>
-          <path d="M13 60h74v6H13Zm6 6v14m62-14v14M28 58c8-13 18-13 29-8l24 8M72 33l13 22v5M67 34c-6 0-9 4-12 9l-5 7m20-14-12 11-13-11-8 11m29-5-8 10-13 3"/>
-        </g>
-      </symbol>
-      <symbol id="map-seaside" viewBox="0 0 100 100">
-        <ellipse cx="50" cy="50" rx="48" ry="45" class="map-badge-outline"/>
-        <g class="map-symbol">
-          <path d="M17 55h66M31 55a13 13 0 0 1 26 0m-13-19v-5m-17 5-4-4m-1 13-5-2M14 66q9-8 18 0t18 0 18 0 18 0M14 76q9-8 18 0t18 0 18 0 18 0"/>
-          <path d="m57 26 12-2 9-13 4 2-4 13 12 9-2 3-14-5-8 8-3-1 4-11Z" fill="#bea583" stroke-width="1.5"/>
-        </g>
-      </symbol>
-      <symbol id="map-child" viewBox="0 0 100 100">
-        <ellipse cx="50" cy="50" rx="48" ry="45" class="map-badge-outline"/>
-        <g class="map-symbol">
-          <circle cx="50" cy="36" r="16"/>
-          <path d="M34 36q11-2 16-12 7 10 15 11m-20 7q5 5 10 0M36 29q-7-6-15 0t-3 19m16-18q-12-3-13 14m44-15q8-6 15 0t3 19m-17-18q13-3 13 14M45 51 34 73h32L55 51M43 55 25 66m31-11 19 11M44 74v12m12-12v12"/>
-          <circle cx="44" cy="36" r="1" fill="currentColor"/><circle cx="56" cy="36" r="1" fill="currentColor"/>
-        </g>
-      </symbol>
+      </g>
     </defs>
+    <svg class="journey-wide" viewBox="0 0 1440 830" preserveAspectRatio="none" width="100%" height="100%">
+      <rect width="1440" height="830" fill="url(#paper)"/>
+      <rect width="1440" height="830" fill="url(#dots)" opacity=".75"/>
+      <g fill="none" stroke="#b09871" opacity=".25">
+        <path d="M34 35H345M1095 35h310V790h-310M345 790H34V35"/>
+        <path d="M44 45H350M1090 45h305V780h-305M350 780H44V45"/>
+        <path d="M-10 164Q141 107 97 237T151 408Q234 446 174 555T277 786M1450 176Q1311 123 1340 283T1284 469Q1190 501 1262 625T1137 818" stroke="#8fa19b" stroke-width="2"/>
+      </g>
+      <use href="#journey-mountains" transform="translate(90 116) scale(1.25)" opacity="0.22"/>
+      <use href="#journey-mountains" transform="translate(165 163) scale(0.9)" opacity="0.22"/>
+      <use href="#journey-mountains" transform="translate(1215 470) scale(1.2)" opacity="0.22"/>
+      <use href="#journey-mountains" transform="translate(1137 510) scale(0.85)" opacity="0.22"/>
+      <use href="#journey-forest" transform="translate(95 420) scale(1.0)"/>
+      <use href="#journey-forest" transform="translate(1260 200) scale(1)"/>
+      <use href="#journey-forest" transform="translate(103 720) scale(1)"/>
+      <use href="#journey-forest" transform="translate(1240 670) scale(0.85)"/>
+      <g transform="translate(1325 106)" opacity=".36" stroke="#987e51" fill="none">
+        <circle r="37"/>
+        <circle r="31" stroke-dasharray="1 4"/>
+        <path d="M0-48L7-7 48 0 7 7 0 48-7 7-48 0-7-7Z"/>
+        <path fill="#b39b6c" d="M0-48L7-7 0 0Z M48 0L7 7 0 0Z M0 48L-7 7 0 0Z M-48 0L-7-7 0 0Z"/>
+        <g font-family="Georgia" font-size="9" stroke="none" fill="#8a6b42" text-anchor="middle">
+          <text y="-55">S</text>
+          <text y="63">J</text>
+          <text x="57" y="3">V</text>
+          <text x="-57" y="3">Z</text>
+        </g>
+      </g>
+      <path d="M222 303Q146 386 223 470Q293 537 248 614Q257 675 394 684Q465 777 720 785Q1025 785 1136 671Q1245 609 1190 503Q1145 413 1209 325" fill="none" stroke="#a77e45" stroke-width="2.5" opacity=".65" stroke-dasharray="3 8" stroke-linecap="round"/>
+      <use href="#journey-ring" transform="translate(235 268) rotate(-24) scale(0.76)"/>
+      <use href="#journey-ring" transform="translate(1210 291) rotate(19) scale(0.76)"/>
+      <g transform="translate(223 470) scale(1.05)">
+        <use href="#journey-massage"/>
+        <text y="54" text-anchor="middle" fill="#806646" font-family="Georgia,serif" font-size="13" font-style="italic">Společná masáž</text>
+      </g>
+      <g transform="translate(394 684) scale(1.05)">
+        <use href="#journey-seaside"/>
+        <text y="54" text-anchor="middle" fill="#806646" font-family="Georgia,serif" font-size="13" font-style="italic">Dovolené u moře</text>
+      </g>
+      <g transform="translate(1136 671) scale(1.05)">
+        <use href="#journey-child"/>
+        <text y="54" text-anchor="middle" fill="#806646" font-family="Georgia,serif" font-size="13" font-style="italic">Naše holčička</text>
+      </g>
+      <g fill="#8f7957" font-family="Georgia" font-style="italic" font-size="14" opacity=".83" text-anchor="middle">
+        <text x="220" y="381">Začátek cesty</text>
+        <text x="1209" y="407">Společný domov</text>
+        <text x="720" y="811" letter-spacing="4">NAŠE SPOLEČNÁ VÝPRAVA</text>
+      </g>
+    </svg>
+    <svg class="journey-narrow" viewBox="0 0 400 710" preserveAspectRatio="none" width="100%" height="100%">
+      <rect width="400" height="710" fill="url(#m-paper)"/>
+      <rect width="400" height="710" fill="url(#m-dots)"/>
+      <use href="#journey-mountains" transform="translate(-16 100) scale(0.65)" opacity="0.16"/>
+      <use href="#journey-mountains" transform="translate(348 361) scale(0.65)" opacity="0.16"/>
+      <use href="#journey-forest" transform="translate(2 427) scale(0.45)"/>
+      <use href="#journey-forest" transform="translate(348 222) scale(0.45)"/>
+      <path d="M53 64Q8 144 24 229T29 375Q8 436 46 471Q42 583 100 635Q140 671 200 660Q311 666 352 496Q373 415 370 327T348 64" fill="none" stroke="#a77e45" stroke-width="1.7" stroke-dasharray="3 6" opacity=".61"/>
+      <use href="#journey-ring" transform="translate(55 52) rotate(-20) scale(0.36)"/>
+      <use href="#journey-ring" transform="translate(345 52) rotate(20) scale(0.36)"/>
+      <use href="#journey-massage" transform="translate(46 471) scale(0.66)"/>
+      <use href="#journey-seaside" transform="translate(200 660) scale(0.66)"/>
+      <use href="#journey-child" transform="translate(352 496) scale(0.66)"/>
+    </svg>
   </svg>
-
-  <div class="journey" role="img" aria-label="Mapa naší společné výpravy. Začátek cesty, společná masáž, dovolené u moře, naše holčička a společný domov.">
-    <svg class="journey-landscape journey-landscape-wide" viewBox="0 0 1440 830" preserveAspectRatio="none">
-      <path class="map-border" d="M345 35H34v755h311m5-745H44v735h306m745-745h310v755h-310m-5-745h305v735h-305"/>
-      <path class="map-river" d="M-20 170c90-38 142-34 123 31S51 348 151 410s40 108 17 158c-36 81 27 157 109 218M1460 184c-160-63-123 33-114 147 12 149-56 127-96 161s-15 88 17 145c45 80-20 145-130 181"/>
-      <use class="map-mountains" href="#map-mountains" x="52" y="109" width="245" height="119"/>
-      <use class="map-mountains" href="#map-mountains" x="1109" y="469" width="269" height="101" transform="translate(2487 0) scale(-1 1)"/>
-      <use class="map-forest" href="#map-forest" x="81" y="386" width="121" height="61"/>
-      <use class="map-forest" href="#map-forest" x="90" y="686" width="120" height="61"/>
-      <use class="map-forest" href="#map-forest" x="1246" y="166" width="122" height="60"/>
-      <use class="map-forest" href="#map-forest" x="1228" y="643" width="104" height="51"/>
-      <path class="map-trail" d="M222 303c-40 45-52 90-29 135s103 86 61 164c-21 39 32 64 97 78 32 7 66 44 131 68 136 52 393 48 525 2 42-15 76-36 91-50 24-23 36-39 62-50 55-32 58-78 35-131s-43-108 14-194"/>
-    </svg>
-    <svg class="journey-landscape journey-landscape-narrow" viewBox="0 0 390 693" preserveAspectRatio="none">
-      <use class="map-mountains" href="#map-mountains" x="-54" y="95" width="124" height="52"/>
-      <use class="map-mountains" href="#map-mountains" x="321" y="349" width="122" height="54"/>
-      <use class="map-forest" href="#map-forest" x="-5" y="405" width="55" height="28"/>
-      <use class="map-forest" href="#map-forest" x="333" y="202" width="54" height="26"/>
-      <path class="map-trail" d="M52 62C34 94 16 148 20 196c1 31 16 99 14 137-1 42-24 70-6 109 8 17 14 25 16 50 4 83 48 168 126 155l54-4c79-15 104-90 120-151 25-96 20-195 3-347l-8-83"/>
-    </svg>
-
-    <svg class="journey-ring journey-ring-start" viewBox="-110 -85 220 170">
-      <use href="#map-ring" x="-110" y="-85" width="220" height="170" transform="rotate(-29)"/>
-    </svg>
-    <svg class="journey-ring journey-ring-home" viewBox="-110 -85 220 170">
-      <use href="#map-ring" x="-110" y="-85" width="220" height="170" transform="rotate(27)"/>
-    </svg>
-    <svg class="journey-compass" viewBox="0 0 124 138"><use href="#map-compass"/></svg>
-
-    <span class="journey-label journey-start-label">Začátek cesty</span>
-    <span class="journey-label journey-home-label">Společný domov</span>
-    <div class="journey-stop journey-massage">
-      <svg viewBox="0 0 100 100"><use href="#map-massage"/></svg>
-      <span class="journey-label">Společná masáž</span>
-    </div>
-    <div class="journey-stop journey-seaside">
-      <svg viewBox="0 0 100 100"><use href="#map-seaside"/></svg>
-      <span class="journey-label">Dovolené u moře</span>
-    </div>
-    <div class="journey-stop journey-child">
-      <svg viewBox="0 0 100 100"><use href="#map-child"/></svg>
-      <span class="journey-label">Naše holčička</span>
-    </div>
-    <span class="journey-caption">Naše společná výprava</span>
-  </div>
 
   <p class="eyebrow">Budeme se brát!</p>
   <h1 id="wedding-title"><span class="hero-name">Jana Crhová <em>&amp;</em></span> <span class="hero-name">Martin Šlemr</span></h1>
