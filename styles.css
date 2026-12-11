@@ -129,13 +129,22 @@ header a:focus-visible {
   line-height: 1.38;
 }
 
+.wedding-motto {
+  margin: calc(8 * var(--hero-unit)) 0 0;
+  padding-inline: 1rem;
+  color: #806442;
+  font-size: calc(14 * var(--hero-unit));
+  font-style: italic;
+  line-height: 1.3;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: 1fr 1.14fr 1fr;
   align-items: center;
   gap: calc(5 * var(--hero-unit));
   width: calc(334 * var(--hero-unit));
-  margin: calc(26 * var(--hero-unit)) auto 0;
+  margin: calc(10 * var(--hero-unit)) auto 0;
 }
 
 .frame {
@@ -594,11 +603,16 @@ footer {
     font-size: 17px;
   }
 
+  .wedding-motto {
+    margin-top: 11px;
+    font-size: 19px;
+  }
+
   .gallery {
     grid-template-columns: 1fr 1.1fr 1fr;
     gap: clamp(13px, 1.53vw, 22px);
     width: clamp(550px, 48.47vw, 698px);
-    margin-top: 48px;
+    margin-top: 13px;
   }
 
   .frame {

@@ -3,6 +3,7 @@
 ## Obsah a funkce
 - Český statický web: Jana Crhová a Martin Šlemr, 1. 5. 2027, sobota.
 - Úvod: jména, datum, čas 11:30, Vila Barbora a tři zástupné fotografie.
+- Mezi údaji o svatbě a galerií je slogan „Dva prsteny. Jedno pouto. Společná cesta.“ ve zlatohnědé kurzívě.
 - Navigace: úvod, program, místo svatby a potvrzení účasti pomocí kotev na jedné stránce. Horní lišta zůstává viditelná při posouvání stránky.
 - Program: svatební obřad v 11:30; další položky budou doplněny později.
 - Místo: Vila Barbora, Hořičky 77, 552 05; interaktivní mapa OpenStreetMap se značkou (50.44782, 15.99720) převzatou ze schválené předlohy; odkazy na Mapy.com a web vily.
