@@ -12,11 +12,11 @@
 - Sekce potvrzení účasti je hned pod úvodem, před Programem. Karta nejprve nabízí volbu Ano nebo Ne. Po výběru zobrazí příslušný formulář. Vzkaz je ve sbalitelné části.
 
 ## Vzhled
-- Schválená předloha je základem implementace. Papírově krémové pozadí (#faf8f3), tmavý text (#383633), tlumená červená (#a84e45).
-- Georgia pro hlavní text, systémové bezpatkové písmo pro navigaci a drobné popisky.
+- Úvod používá SVG ilustrace z HTML předlohy C v issue #11. Krémová mapa má jemnou strukturu papíru, zlaté prsteny, tečkovanou trasu a ilustrované zastávky. Zbytek webu má krémové pozadí (#f8f6f1), tmavý text (#383633) a tlumený červený akcent (#a84e45).
+- Georgia pro hlavní text s náhradním písmem Noto Serif, systémové bezpatkové písmo pro navigaci a drobné popisky.
 - Tři mírně natočené rámy (-7°, 3°, 8°) s různými odstíny, realistickými stíny a SVG zástupnými obrázky; ponechat do dodání vlastních fotografií.
-- Zachovat ručně kreslené postavičky, srdce, rozestupy a členění předlohy.
-- Responzivní rozvržení od malých mobilů; kompaktní varianta do 550 px.
+- Pod rámečky zůstávají ručně kreslené postavičky, srdce a uvítací věta. Široká verze mapy má kompas a názvy zastávek.
+- Pod 900 px se jména zobrazují na dvou řádcích, prsteny jsou v horních rozích a trasa vede po stranách k dolní zastávce. Navigace zůstává viditelná.
 
 ## Technické požadavky a akceptace
 - HTML5, CSS3, žádný JavaScript, npm, framework, build ani backend.
