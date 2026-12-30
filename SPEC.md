@@ -5,10 +5,15 @@
 - Úvod: jména, datum, čas 11:30, Vila Barbora a tři zástupné fotografie.
 - Mezi údaji o svatbě a galerií je slogan „Dva prsteny. Jedno pouto. Společná cesta.“ ve zlatohnědé kurzívě.
 - Navigace: úvod, program, místo svatby a potvrzení účasti pomocí kotev na jedné stránce. Horní lišta zůstává viditelná při posouvání stránky.
-- Program: svatební obřad v 11:30; další položky budou doplněny později.
+- Program: příjezd svatebních hostů od 10:30 a svatební obřad v 11:30. Další položky budou doplněny později.
 - Místo: Vila Barbora, Hořičky 77, 552 05; interaktivní mapa OpenStreetMap se značkou (50.44782, 15.99720) převzatou ze schválené předlohy; odkazy na Mapy.com a web vily.
 
-- Pod místem svatby je samostatná sekce s nadpisem „Další info brzy doplníme“.
+- Pod místem svatby následují sekce Ubytování, Doprava tam a zpět, Dress code a Svatební dary, v tomto pořadí.
+- Ubytování pro hosty z daleka je k dispozici ve Vile Barbora a v penzionu v Hořičkách. Podrobnosti se domlouvají individuálně a stanování u vily není možné.
+- Pro neubytované hosty, zejména Dvoráky, je zajištěn rozvoz autem nebo taxíkem s řidičem.
+- Dress code je Elegant Chic. Doporučené je slavnostní oblečení v jemných, přírodních a tlumených odstínech a pohodlná obuv pro venkovní část svatby. Hosté mají přijít v tom, v čem jim bude dobře.
+- U svatebních darů je upřednostněn finanční příspěvek.
+- Za novými sekcemi následuje „Další info brzy doplníme“.
 - Potvrzení účasti přes Formspree do 31. ledna 2027. Jedna odpověď za pozvánku, povinné jméno odpovídající osoby a volba účasti. Při kladné odpovědi jsou povinná jména přítomných dospělých (včetně případného doprovodu) a počet dětí s výchozí hodnotou 0. Kontaktní e-mail a vzkaz jsou nepovinné.
 - Sekce potvrzení účasti je hned pod úvodem, před Programem. Karta nejprve nabízí volbu Ano nebo Ne. Po výběru zobrazí příslušný formulář. Vzkaz je ve sbalitelné části.
 

@@ -233,6 +233,17 @@ header a:focus-visible {
   border-top:1px solid #e4dfd6;
 }
 
+.section-copy {
+  max-width:600px;
+  margin-inline:auto;
+}
+
+.dress-code-style {
+  color:var(--red);
+  font-size:23px;
+  font-style:italic;
+}
+
 #ucast {
   width: calc(100% - 46px);
   padding: clamp(12px, 3vw, 36px) 0 45px;
@@ -262,13 +273,20 @@ h2 {
   padding-left:24px;
   border-left:1px dashed #b6aea1;
   text-align:left;
+}
+
+.timeline-entry {
   position:relative;
 }
 
-.timeline:before {
+.timeline-entry + .timeline-entry {
+  margin-top:24px;
+}
+
+.timeline-entry::before {
   content:'♥';
   position:absolute;
-  left:-10px;
+  left:-34px;
   top:0;
   background:var(--paper);
   color:var(--red);
