@@ -2,7 +2,7 @@
 
 ## Obsah a funkce
 - Český statický web: Jana Crhová a Martin Šlemr, 1. 5. 2027, sobota.
-- Úvod: jména, datum, čas 11:30, Vila Barbora a tři zástupné fotografie.
+- Úvod: jména, datum, čas 11:30, Vila Barbora a tři dodané fotografie. Zleva jsou v pořadí IMG_20230409_144034, IMG_20250105_142413 a IMG_20230616_184329.
 - Mezi údaji o svatbě a galerií je slogan „Dva prsteny. Jedno pouto. Společná cesta.“ ve zlatohnědé kurzívě.
 - Navigace vede pomocí kotev na úvod, program, místo svatby, ubytování, dopravu, dress code, svatební dary a potvrzení účasti. Horní lišta zůstává viditelná při posouvání stránky. Pod 900 px se odkazy rozbalují přes ikonu se třemi čárkami a nápisem Menu. Po výběru kapitoly se menu zavře.
 - Program: příjezd svatebních hostů od 10:30 a svatební obřad v 11:30. Další položky budou doplněny později.
@@ -20,7 +20,7 @@
 ## Vzhled
 - Úvod používá SVG ilustrace z HTML předlohy C v issue #11. Krémová mapa má jemnou strukturu papíru, zlaté prsteny, tečkovanou trasu a ilustrované zastávky. Zbytek webu má krémové pozadí (#f8f6f1), tmavý text (#383633) a tlumený červený akcent (#a84e45).
 - Georgia pro hlavní text s náhradním písmem Noto Serif, systémové bezpatkové písmo pro navigaci a drobné popisky.
-- Tři mírně natočené rámy (-7°, 3°, 8°) s různými odstíny, realistickými stíny a SVG zástupnými obrázky; ponechat do dodání vlastních fotografií.
+- Tři mírně natočené rámy (-7°, 3°, 8°) s různými odstíny a realistickými stíny. Fotografie jsou zmenšené, uložené ve formátu WebP a při zobrazení jemně tónované do teplých, tlumených barev.
 - Pod rámečky zůstávají ručně kreslené postavičky, srdce a uvítací věta. Široká verze mapy má kompas a pět popisků „Začátek cesty“, „Společná masáž“, „Společné výlety“, „Společná Áďa“ a „Společný domov“. Pod mapou není nadpis.
 - Pod 900 px se jména zobrazují na dvou řádcích, prsteny jsou v horních rozích a trasa vede po stranách k dolní zastávce.
 
