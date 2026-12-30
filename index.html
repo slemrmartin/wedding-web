@@ -6,15 +6,23 @@
 <body>
 <header>
   <a class="brand" href="#uvod">Naše svatba <span class="heart">♥</span></a>
-  <nav aria-label="Navigace">
-    <a href="#program">Program</a>
-    <a href="#misto">Místo svatby</a>
-    <a href="#ubytovani">Ubytování</a>
-    <a href="#doprava">Doprava tam a zpět</a>
-    <a href="#dress-code">Dress code</a>
-    <a href="#svatebni-dary">Svatební dary</a>
-    <a href="#ucast">Účast</a>
-  </nav>
+  <div class="header-menu" id="menu" tabindex="-1">
+    <a class="menu-toggle" href="#otevrit-menu" aria-label="Zavřít menu" aria-controls="navigace" aria-expanded="true">
+      <span class="menu-icon" aria-hidden="true">×</span> Zavřít
+    </a>
+    <nav id="navigace" aria-label="Navigace">
+      <a href="#program">Program</a>
+      <a href="#misto">Místo svatby</a>
+      <a href="#ubytovani">Ubytování</a>
+      <a href="#doprava">Doprava tam a zpět</a>
+      <a href="#dress-code">Dress code</a>
+      <a href="#svatebni-dary">Svatební dary</a>
+      <a href="#ucast">Účast</a>
+    </nav>
+  </div>
+  <a class="menu-toggle menu-open" id="otevrit-menu" href="#menu" aria-label="Otevřít menu" aria-controls="navigace" aria-expanded="false">
+    <span class="menu-icon" aria-hidden="true">☰</span> Menu
+  </a>
 </header>
 
 <main>

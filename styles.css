@@ -3,6 +3,7 @@
   --ink: #383633;
   --red: #a84e45;
   --muted: #78716a;
+  --header-height: 59px;
 }
 
 * {
@@ -11,7 +12,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 8.5rem;
+  scroll-padding-top: calc(var(--header-height) + .5rem);
 }
 
 body {
@@ -31,12 +32,12 @@ header {
   top: 0;
   z-index: 3;
   max-width: 1050px;
-  min-height: 59px;
+  min-height: var(--header-height);
   margin: auto;
   padding: 10px clamp(10px, 3.85vw, 25px);
   padding-inline-end: clamp(10px, 5.4vw, 25px);
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
   gap: .5rem;
   background: var(--paper);
@@ -50,20 +51,59 @@ header {
   white-space: nowrap;
 }
 
+.header-menu {
+  display: none;
+  position: fixed;
+  inset: var(--header-height) 0 auto;
+}
+
+.header-menu:target {
+  display: block;
+}
+
+.header-menu:target ~ .menu-open {
+  visibility: hidden;
+}
+
+.menu-toggle {
+  position: fixed;
+  inset-block-start: calc((var(--header-height) - 44px) / 2);
+  inset-inline-end: clamp(10px, 5.4vw, 25px);
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  padding-inline: .75rem;
+  border: 1px solid #e4dfd6;
+  border-radius: 3px;
+  font: 14px/1.4 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.menu-icon {
+  color: var(--red);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .125rem clamp(.75rem, 2vw, 1.25rem);
-  font: clamp(12px, 3.08vw, 14px)/1.4 system-ui, sans-serif;
+  max-height: calc(100vh - var(--header-height));
+  max-height: calc(100dvh - var(--header-height));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: .5rem clamp(10px, 3.85vw, 25px);
+  background: var(--paper);
+  border-bottom: 1px solid #e4dfd6;
+  box-shadow: 0 8px 18px #3836331a;
+  font: 1rem/1.4 system-ui, sans-serif;
 }
 
 nav a {
   display: flex;
   align-items: center;
-  min-height: 24px;
+  min-height: 44px;
+  padding: .375rem .75rem;
   text-decoration: none;
-  white-space: nowrap;
 }
 
 nav a:hover {
@@ -560,12 +600,6 @@ footer {
   }
 }
 
-@media (width >= 700px) {
-  html {
-    scroll-padding-top: 6rem;
-  }
-}
-
 @media (520px < width < 900px) {
   .hero {
     background: radial-gradient(ellipse at center, #faf8f3 44%, #efe7d9);
@@ -577,19 +611,44 @@ footer {
 }
 
 @media (width >= 900px) {
-  html {
-    scroll-padding-top: 5.25rem;
+  :root {
+    --header-height: 75px;
   }
 
   header {
-    min-height: 75px;
     padding-inline-end: 33px;
-    flex-direction: row;
-    justify-content: space-between;
   }
 
   .brand {
     font-size: 22px;
+  }
+
+  .header-menu {
+    display: block;
+    position: static;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .125rem clamp(.75rem, 2vw, 1.25rem);
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    font-size: 14px;
+  }
+
+  nav a {
+    min-height: 24px;
+    padding: 0;
+    white-space: nowrap;
   }
 
   nav a:last-child {
