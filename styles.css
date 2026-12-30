@@ -188,7 +188,7 @@ header a:focus-visible {
   grid-template-columns: 1fr 1.14fr 1fr;
   align-items: center;
   gap: calc(5 * var(--hero-unit));
-  width: calc(334 * var(--hero-unit));
+  width: calc(306 * var(--hero-unit));
   margin: calc(10 * var(--hero-unit)) auto 0;
 }
 
@@ -212,29 +212,23 @@ header a:focus-visible {
 }
 
 .photo {
-  position: relative;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
+  display: block;
+  width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
-  background: #e8e2d8;
-  color: #706b61;
+  object-fit: cover;
+  object-position: center 25%;
+  filter: saturate(.72) sepia(.12) brightness(1.05) contrast(.96);
 }
 
 .frame:nth-child(2) .photo {
-  background: #e4ded1;
+  object-position: center 65%;
+  filter: saturate(.76) sepia(.08) contrast(.96);
 }
 
-.photo svg {
-  width: 70%;
-  opacity: .65;
-}
-
-.photo small {
-  position: absolute;
-  inset: auto 0 calc(5 * var(--hero-unit));
-  font: max(6px, calc(6.5 * var(--hero-unit))) system-ui, sans-serif;
-  text-transform: uppercase;
+.frame:nth-child(3) .photo {
+  object-position: center top;
+  filter: saturate(.62) sepia(.14) brightness(1.07) contrast(.94);
 }
 
 .sketch {
@@ -693,7 +687,7 @@ footer {
   .gallery {
     grid-template-columns: 1fr 1.1fr 1fr;
     gap: clamp(13px, 1.53vw, 22px);
-    width: clamp(550px, 48.47vw, 698px);
+    width: clamp(510px, 43.8vw, 630px);
     margin-top: 13px;
   }
 
@@ -701,12 +695,6 @@ footer {
     padding: 8px;
     border-width: 7px;
     box-shadow: 5px 7px 0 #372b201f;
-  }
-
-  .photo small {
-    inset-block-end: 10px;
-    font-size: 10px;
-    letter-spacing: .1em;
   }
 
   .sketch {
