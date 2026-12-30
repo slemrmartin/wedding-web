@@ -5,7 +5,7 @@
 - Úvod: jména, datum, čas 11:30, Vila Barbora a tři dodané fotografie. Zleva jsou v pořadí IMG_20230409_144034, IMG_20250105_142413 a IMG_20230616_184329.
 - Mezi údaji o svatbě a galerií je slogan „Dva prsteny. Jedno pouto. Společná cesta.“ ve zlatohnědé kurzívě.
 - Navigace vede pomocí kotev na úvod, program, místo svatby, ubytování, dopravu, dress code, svatební dary a potvrzení účasti. Horní lišta zůstává viditelná při posouvání stránky. Pod 900 px se odkazy rozbalují přes ikonu se třemi čárkami a nápisem Menu. Po výběru kapitoly se menu zavře.
-- Program: příjezd svatebních hostů od 10:30 a svatební obřad v 11:30. Další položky budou doplněny později.
+- Program: příjezd svatebních hostů od 10:30 a svatební obřad v 11:30. Za časovým rozpisem je věta „Další program bude překvapení“.
 - Místo: Vila Barbora, Hořičky 77, 552 05; interaktivní mapa OpenStreetMap se značkou (50.44782, 15.99720) převzatou ze schválené předlohy; odkazy na Mapy.com a web vily.
 
 - Pod místem svatby následují sekce Ubytování, Doprava tam a zpět, Dress code a Svatební dary, v tomto pořadí.
