@@ -13,7 +13,7 @@
 - Pro neubytované hosty, zejména Dvoráky, je zajištěn rozvoz autem nebo taxíkem s řidičem.
 - Dress code je Elegant Chic. Doporučené je slavnostní oblečení v jemných, přírodních a tlumených odstínech a pohodlná obuv pro venkovní část svatby. Hosté mají přijít v tom, v čem jim bude dobře.
 - Svatební dary: „Preferujeme spíš finanční příspěvek. Nové hrnce, peřiny po babičce a pět kávovarů neuplatníme :D“
-- Za novými sekcemi následuje „Další info brzy doplníme“.
+- Za sekcí Svatební dary následuje patička se srdíčkem a textem „1. 5. 2027 · Už se na vás těšíme!“.
 - Potvrzení účasti přes Formspree do 31. ledna 2027. Jedna odpověď za pozvánku, povinné jméno odpovídající osoby a volba účasti. Při kladné odpovědi jsou povinná jména přítomných dospělých (včetně případného doprovodu) a počet dětí s výchozí hodnotou 0. Kontaktní e-mail a vzkaz jsou nepovinné.
 - Sekce potvrzení účasti je hned pod úvodem, před Programem. Karta nejprve nabízí volbu Ano nebo Ne. Po výběru zobrazí příslušný formulář. Vzkaz je ve sbalitelné části.
 
